@@ -17,7 +17,7 @@ Executes a function using `pcall()` with retry attempts.
 |---|---|---|
 | `event` | `() -> any` | Function you would normally call with `pcall()` |
 | `times` | `number` | Number of times the pcall should retry if it fails |
-| `delay` | `number` | Time between each retried pcall |
+| `delay` | `number` | Time between each retried pcall while pausing the current thread |
 
 **Returns**
 
